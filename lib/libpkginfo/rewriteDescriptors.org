@@ -46,7 +46,7 @@
         expr = lib.libpkginfo.rewriteDescriptors {
           pjs       = data;
           resolves  = xform;
-          depFields = ["dependencies"]
+          depFields = ["dependencies"];
         };
         # What we expect the output to be.
         expected = {
