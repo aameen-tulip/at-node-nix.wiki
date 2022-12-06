@@ -25,9 +25,9 @@
       };
       # Lets grab a source tree to scrape from.
       src = builtins.fetchTree {
-        type = "tarball";
+        type    = "tarball";
         narHash = "sha256-E3+DvwgglDWVPPUVoggGWI8OFZR0YJ5zk7nYB4+UwLI=";
-        url = "https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz";
+        url     = "https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz";
       };
       # Lets scrape!
       metaEnt = lib.libpjs.metaEntFromPjsNoWs' fenv {
