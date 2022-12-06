@@ -1,4 +1,4 @@
-[[https://github.com/aameen-tulip/at-node-nix/blob/main/lib/pkg-json.nix][lib.libpjs.metaEntFromPjsNoWs]]
+[[https://github.com/aameen-tulip/at-node-nix/blob/main/lib/pkg-json.nix#L176][lib.libpjs.metaEntFromPjsNoWs]]
   Generic ~package.json -> metaEnt~ pipeline.
   Accepts =fenv= args, followed by ~{ pjs?, pjsDir?, ... }:~ and a few
   other configurables.
